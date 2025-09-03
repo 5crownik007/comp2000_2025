@@ -12,6 +12,12 @@ public class Grid {
     }
   }
 
+  public Cell cellAtPoint(Point p) {
+    int x = (p.x-10)/Cell.size;
+    int y = (p.y-10)/Cell.size;
+    return this.cellAtColRow(x,y);
+  }
+
   public void paint(Graphics g, Point mousePos) {
     for(int i=0; i<cells.length; i++) {
       for(int j=0; j<cells[i].length; j++) {
